@@ -1,12 +1,13 @@
 # 下載java及教材
 * 去nand2tetris找software
-* 點文章中的this one
+* 點文章中的download和this one
 * 下載java
 
 # 操作
+* 在編譯器中找出hdl檔進行編輯
+* 開java
 * 點左上角的File
-* 打開Load Script並找到測試檔tst
-* hdl為晶片檔，在上面更改
+* 打開Load Script並找到測試檔tst，並運行(Load Chip是開晶片檔hdl)
 
 # 使用nand2tetris需要java的環境
 
