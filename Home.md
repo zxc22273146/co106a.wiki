@@ -11,32 +11,40 @@
 
 # 使用nand2tetris需要java的環境
 
-`usertekiiMac:nand2tetris user$ ls`
+```
+usertekiiMac:nand2tetris user$ ls
 
-`projects        tools`
+projects        tools
 
-`usertekiiMac:nand2tetris user$ cd tools`
+usertekiiMac:nand2tetris user$ cd tools
 
-`usertekiiMac:tools user$ ls`
+usertekiiMac:tools user$ ls
 
-`Assembler.bat           OS`
+Assembler.bat           OS
 
-`Assembler.sh            TextComparer.bat`
+Assembler.sh            TextComparer.bat
 
-`CPUEmulator.bat         TextComparer.sh`
+CPUEmulator.bat         TextComparer.sh
 
-`CPUEmulator.sh          VMEmulator.bat`
+CPUEmulator.sh          VMEmulator.bat
 
-`HardwareSimulator.bat   VMEmulator.sh`
+HardwareSimulator.bat   VMEmulator.sh
 
-`HardwareSimulator.sh    bin`
+HardwareSimulator.sh    bin
 
-`JackCompiler.bat        builtInChips`
+JackCompiler.bat        builtInChips
 
-`JackCompiler.sh         builtInVMCode`
+JackCompiler.sh         builtInVMCode
 
-`usertekiiMac:tools user$ chmod 777 HardwareSimulator.sh`
+usertekiiMac:tools user$ chmod 777 HardwareSimulator.sh
 
-`usertekiiMac:tools user$ ./HardwareSimulator.sh`
+usertekiiMac:tools user$ ./HardwareSimulator.sh
 
-`usertekiiMac:tools user$`
+usertekiiMac:tools user$
+
+```
+
+git add -A
+git commit -m "finish Not.hdl"
+git push origin master
+history(把前幾個指令列出)
