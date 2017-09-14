@@ -9,6 +9,7 @@
 * hdl為晶片檔，在上面更改
 
 # 使用nand2tetris需要java的環境
+
 `usertekiiMac:nand2tetris user$ ls
 projects        tools
 usertekiiMac:nand2tetris user$ cd tools
