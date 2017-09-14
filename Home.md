@@ -10,7 +10,7 @@
 
 # 使用nand2tetris需要java的環境
 
-`usertekiiMac:nand2tetris user$ ls
+`usertekiiMac:nand2tetris user$ ls`
  projects        tools
  usertekiiMac:nand2tetris user$ cd tools
  usertekiiMac:tools user$ ls
@@ -24,4 +24,4 @@
  JackCompiler.sh         builtInVMCode
  usertekiiMac:tools user$ chmod 777 HardwareSimulator.sh
  usertekiiMac:tools user$ ./HardwareSimulator.sh
- usertekiiMac:tools user$`
+ usertekiiMac:tools user$
