@@ -24,8 +24,7 @@ HardwareSimulator.bat   VMEmulator.sh
 HardwareSimulator.sh    bin
 JackCompiler.bat        builtInChips
 JackCompiler.sh         builtInVMCode
-usertekiiMac:tools user$ chmod 777 HardwareSimulator.sh
-usertekiiMac:tools user$ ./HardwareSimulator.sh
+usertekiiMac:tools user$ ./HardwareSimulator.sh(dos使用.\HardwareSimulator.bat即可)
 usertekiiMac:tools user$
 
 ```
