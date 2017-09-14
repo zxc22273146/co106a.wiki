@@ -1,3 +1,12 @@
+* 去nand2tetris找software
+* 點文章中的this one
+* 下載java
+
+* 操作
+* 點左上角的File
+* 打開Load Script並找到測試檔tst
+* hdl為晶片檔不能改但能知道結果
+
 * usertekiiMac:nand2tetris user$ ls
 * projects        tools
 * usertekiiMac:nand2tetris user$ cd tools
