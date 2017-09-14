@@ -11,8 +11,8 @@
 # 使用nand2tetris需要java的環境
 
 `usertekiiMac:nand2tetris user$ ls`
- projects        tools
- usertekiiMac:nand2tetris user$ cd tools
+ `projects        tools`
+ `usertekiiMac:nand2tetris user$ cd tools`
  usertekiiMac:tools user$ ls
  Assembler.bat           OS
  Assembler.sh            TextComparer.bat
