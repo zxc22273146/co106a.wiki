@@ -30,7 +30,10 @@ usertekiiMac:tools user$
 
 ```
 
+```
 git add -A
 git commit -m "finish Not.hdl"
 git push origin master
 history(把前幾個指令列出)
+
+```
