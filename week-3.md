@@ -10,6 +10,6 @@
 
   1   1    0      1
 ```
-  carry=ab
+* carry=ab
 
-  sum=ab/+a/b=XOR
+* sum=ab/+a/b=XOR
