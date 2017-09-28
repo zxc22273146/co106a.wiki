@@ -1,4 +1,4 @@
-* 半加器真值表
+* 半加器(halfadder)真值表
 ```
   a   b   sum   carry
 
@@ -10,13 +10,14 @@
 
   1   1    0      1
 ```
-* carry=ab
 
-* sum=ab/+a/b=XOR
+* sum = ab/ + a/b = a XOR b
+
+* carry = ab
 
 ***
 
-* 全加器真值表
+* 全加器(fulladder)真值表
 ```
   a   b   c   sum   carry
 
