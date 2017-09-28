@@ -1,4 +1,4 @@
-* 半加器(halfadder)真值表
+* 半加器(Half adder)真值表
 ```
   a   b   sum   carry
 
@@ -17,7 +17,7 @@
 
 ***
 
-* 全加器(fulladder)真值表
+* 全加器(Full adder)真值表
 ```
   a   b   c   sum   carry
 
