@@ -11,7 +11,7 @@
   1   1     0      1
 ```
 
-* sum = a XOR b
+* sum = a bar b + a b bar = a XOR b
 
 * carry = ab
 
