@@ -70,7 +70,7 @@
 
   1    out = !x + y
 
-  1    out = !out = ! ( !x + y ) = x * !y = x - y
+  1    out = !out = ! ( !x + y ) = x & !y = x - y
 ```
 * (x,y) = x | y
 ```
@@ -82,7 +82,7 @@
 
   1    y = !y
 
-  0    out = !x * !y
+  0    out = !x & !y
 
-  1    out = !out = ! ( !x * !y ) = x + y
+  1    out = !out = ! ( !x & !y ) = x + y
 ```
