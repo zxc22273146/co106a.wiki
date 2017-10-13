@@ -11,9 +11,9 @@
   1   1     0      1
 ```
 
-* sum = a bar b + a b bar = a XOR b
+* sum=a bar b+a b bar=a XOR b
 
-* carry = ab
+* carry=ab
 
 ***
 
@@ -38,6 +38,6 @@
   1   1   1     1      1
 ```
 
-* sum = a XOR b XOR c
+* sum=a XOR b XOR c
 
-* carry = ab + ac + bc
+* carry=ab+ac+bc
