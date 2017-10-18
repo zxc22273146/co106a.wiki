@@ -32,7 +32,7 @@ usertekiiMac:tools user$ ./HardwareSimulator.sh
 
 ```
 git add -A
-git commit -m "finish Not.hdl"
+git commit -m "finish"
 git push origin master
 history(把前幾個指令列出)
 ```
