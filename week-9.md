@@ -61,7 +61,7 @@
 
   @ else    //if(a-b>0)
 
-  D;JGT    //goto(else)
+  D;JGT    //goto(label)
 
   @ b    //
 
@@ -82,4 +82,26 @@
   @ r    //
 
   M=D    //r=a
+```
+
+```
+  @ a
+
+  D=M
+
+  @ b
+
+  D=D-M
+
+  D=a
+
+  D=D-b
+
+  if(D>0) goto(label)
+
+  r=b
+
+  goto end
+
+  r=a
 ```
