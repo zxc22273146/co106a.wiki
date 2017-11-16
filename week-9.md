@@ -37,3 +37,10 @@
 
   M=D
 ```
+
+* max(a,b) {
+    if(a>b)
+      r=a
+    else
+      r=b
+}
